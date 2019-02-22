@@ -1,0 +1,1 @@
+The Vincoin Cash Ambassadors Program
